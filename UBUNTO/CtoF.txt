@@ -1,0 +1,6 @@
+INPUT        # Enter Celsius temperature
+MUL 9 
+DIV 5 
+ADD 32 
+PRINT 
+HALT 

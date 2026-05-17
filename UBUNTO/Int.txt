@@ -1,0 +1,7 @@
+# SI = (Principal × Rate × Time) / 100
+INPUT 
+MUL 5 
+MUL 2 
+DIV 100 
+PRINT 
+HALT 
